@@ -5,7 +5,7 @@
 
 ## 🛠 Tech Stack
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nodejs,git,figma" />
+  <img src="https://skillicons.dev/icons?i=c,java,sqlserver,html,css,js,ts,react,nodejs,git,figma" />
 </p>
 
 ---
